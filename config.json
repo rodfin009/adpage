@@ -726,6 +726,46 @@
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/DE.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-http-01.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-http-02.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-http-03.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "socks5",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-socks5-01.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "socks5",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-socks5-02.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "socks5",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-socks5-03.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "socks4",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-socks4-01.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "socks4",
+   "url": "https://rodfin009.github.io/adpage/archives/archive-socks4-02.txt"
   }
  ]
 }
