@@ -556,6 +556,176 @@
    "tier": "A",
    "proto": "socks5",
    "url": "https://proxy-scraper.de/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/us/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/us/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/gb/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/gb/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/au/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/au/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/ca/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/ca/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/de/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/de/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/ae/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/fr/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/fr/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/sa/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/es/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/es/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/it/http.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/it/socks5.txt"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=us&scheme=1&limit=1000"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=gb&scheme=1&limit=1000"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=au&scheme=1&limit=1000"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=ca&scheme=1&limit=1000"
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=de&scheme=1&limit=1000"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=socks5&country=us&scheme=1&limit=1000"
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=socks5&country=de&scheme=1&limit=1000"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/https.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/http.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "socks4",
+   "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks4.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/connect.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/US.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/GB.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/AU.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/CA.txt"
+  },
+  {
+   "tier": "C",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/by-country/DE.txt"
   }
  ]
 }
