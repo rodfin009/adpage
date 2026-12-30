@@ -1,5 +1,5 @@
 {
- "configVersion": 42,
+ "configVersion": 43,
  "configPollSec": 300,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 43,
+ "latestVersion": 44,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1778,5 +1778,19 @@
    "category": 4,
    "enabled": true
   }
- ]
+ ],
+ "sourceCore": {
+  "enabled": true,
+  "explore": 0.1,
+  "power": 4,
+  "forgetAt": 500,
+  "minShare": 0.001,
+  "maxShare": 0.25,
+  "boostScale": 160,
+  "readyTargetMult": 2.0,
+  "protocolWeights": {},
+  "countryWeights": {},
+  "sourceWeights": {},
+  "disabledSources": []
+ }
 }
