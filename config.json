@@ -1,5 +1,5 @@
 {
- "configVersion": 57,
+ "configVersion": 58,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 51,
+ "latestVersion": 52,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1855,7 +1855,7 @@
    "maint": false
   },
   "titles": {
-   "maint": "التحديث v51 متوفر — اضغط زر التحديث هنا"
+   "maint": "التحديث v52 متوفر — اضغط زر التحديث هنا"
   },
   "texts": {},
   "colors": {},
@@ -1871,15 +1871,15 @@
   },
   "customSections": [
    {
-    "id": "update-v51",
-    "title": "تحديث v51 متوفر الآن",
-    "body": "المميز أول فحص فقط ولا يتحرك بإعادة معروف، والتراكمي كل فحص منجز شامل إعادة المعروف ولا ينقص أبداً.",
+    "id": "update-v52",
+    "title": "تحديث v52 متوفر الآن",
+    "body": "فاحص هوية الخروج بعينة قياس خفيفة 10٪ لا تمنع الجاهز، وعدّادات نجاحه وفشله وخروجه الخاطئ تصل Muse.",
     "fold": false,
     "rows": [],
     "buttons": [
      {
-      "label": "تنزيل v50 وتثبيته مباشرة",
-      "url": "https://rodfin009.github.io/adpage/visitor-v50.apk"
+      "label": "تنزيل v52 وتثبيته مباشرة",
+      "url": "https://rodfin009.github.io/adpage/visitor-v52.apk"
      }
     ]
    },
@@ -1936,9 +1936,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 51,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v51.apk",
-  "notes": "v51 المميز يبقى مميزاً فعلاً: أول فحص فقط، والتراكمي كل فحص شامل إعادة المعروف ولا ينقص، ونسبته من كل المرشحين"
+  "latestVersion": 52,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v52.apk",
+  "notes": "v52 فاحص هوية الخروج (خطة Kilo): عينة قياس خفيفة 10٪ لا تمنع الجاهز، وMuse يشدده عن بُعد عند الحاجة"
  },
  "hist": {
   "uploadUrl": "",
@@ -1946,5 +1946,15 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v51.apk"
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v52.apk",
+ "egressProbe": {
+  "enabled": true,
+  "mode": "sample",
+  "samplePct": 10,
+  "url": "https://httpbin.org/get?nonce={nonce}",
+  "timeoutMs": 6000,
+  "cacheMin": 30,
+  "strictExitIp": false,
+  "strictCountry": true
+ }
 }
