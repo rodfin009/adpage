@@ -1,5 +1,5 @@
 {
- "configVersion": 75,
+ "configVersion": 76,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -79,7 +79,7 @@
  "checking": {
   "fetchFreshSec": 60,
   "fetchFullSec": 1800,
-  "fetchThreads": 8,
+  "fetchThreads": 4,
   "freshBoostA": 220,
   "freshBoostB": 180,
   "newBoostA": 180,
@@ -107,13 +107,13 @@
    0,
    -300
   ],
-  "connectTimeoutMs": 4000,
+  "connectTimeoutMs": 2500,
   "handshakeTimeoutMs": 5000,
   "batchCap": 0,
   "coordinators": 16,
   "queueMult": 3,
   "readyCap": 4000,
-  "readyTopK": 6,
+  "readyTopK": 40,
   "reportSec": 15,
   "protocols": {
    "http": true,
