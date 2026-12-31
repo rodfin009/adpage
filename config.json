@@ -1,5 +1,5 @@
 {
- "configVersion": 46,
+ "configVersion": 47,
  "configPollSec": 300,
  "dwellMs": 35000,
  "enabled": true,
@@ -71,7 +71,7 @@
   "loadTimeoutMs": 45000,
   "stationRetry": 0,
   "blockMedia": true,
-  "blockImages": false,
+  "blockImages": true,
   "webDestroyEvery": 20,
   "laneBirthGate": 2
  },
