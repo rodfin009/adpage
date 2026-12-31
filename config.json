@@ -1,5 +1,5 @@
 {
- "configVersion": 59,
+ "configVersion": 60,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 52,
+ "latestVersion": 53,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -24,26 +24,18 @@
  },
  "destinations": [
   {
-   "id": "asiafilm",
-   "name": "سمارت asiafilm",
-   "url": "https://asiafilm.org/4/375d26ff86578401187435b6b21f624a",
-   "block": 10,
+   "id": "adzptp",
+   "name": "Adz2You PTP (يقبل الآلية صراحة)",
+   "url": "https://ptpss.online/v.php?user=6998",
+   "block": 12,
    "weight": 1,
    "enabled": true
   },
   {
-   "id": "araplhn",
-   "name": "سمارت araplhn",
-   "url": "https://araplhn.org/4/9c00060d00d30cb58d1eaab95e8e1809",
-   "block": 9,
-   "weight": 1,
-   "enabled": true
-  },
-  {
-   "id": "stack",
-   "name": "صفحة التكديس",
-   "url": "https://rodfin009.github.io/adpage/stack.html",
-   "block": 8,
+   "id": "adzsmart",
+   "name": "Adz2You Smart (يقبل الآلية صراحة)",
+   "url": "https://smartss.top/serve/dl.php?user=Njk5OA%3D%3D",
+   "block": 13,
    "weight": 1,
    "enabled": true
   }
@@ -52,9 +44,8 @@
   "enabled": true,
   "rotate": true,
   "order": [
-   "asiafilm",
-   "araplhn",
-   "stack"
+   "adzptp",
+   "adzsmart"
   ],
   "consecNetFailLimit": 2,
   "perStationCooldown": true,
@@ -1871,15 +1862,15 @@
   },
   "customSections": [
    {
-    "id": "update-v52",
-    "title": "تحديث v52 متوفر الآن",
-    "body": "فاحص هوية الخروج بعينة قياس خفيفة 10٪ لا تمنع الجاهز، وعدّادات نجاحه وفشله وخروجه الخاطئ تصل Muse.",
+    "id": "update-v53",
+    "title": "تحديث v53 متوفر الآن — إصلاح التعليق والخروج",
+    "body": "حفظ متدفق بلا خريطة عملاقة، حفظة ثقيلة واحدة كل دقيقة، إحياء ذاتي. الوجهات Adz2You فقط (يصرح بقبول الآلية).",
     "fold": false,
     "rows": [],
     "buttons": [
      {
-      "label": "تنزيل v52 وتثبيته مباشرة",
-      "url": "https://rodfin009.github.io/adpage/visitor-v52.apk"
+      "label": "تنزيل v53 وتثبيته مباشرة",
+      "url": "https://rodfin009.github.io/adpage/visitor-v53.apk"
      }
     ]
    },
@@ -1936,9 +1927,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 52,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v52.apk",
-  "notes": "v52 فاحص هوية الخروج (خطة Kilo): عينة قياس خفيفة 10٪ لا تمنع الجاهز، وMuse يشدده عن بُعد عند الحاجة"
+  "latestVersion": 53,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v53.apk",
+  "notes": "v53 إصلاح التعليق والخروج: حفظ ملفات حي/ميت/عام متدفق بلا خريطة عملاقة، حفظة ثقيلة واحدة كل دقيقة، إحياء ذاتي وعدّاد سبب خروج يصل Muse. الوجهات Adz2You فقط لأنه يصرح بقبول الزيارات الآلية."
  },
  "hist": {
   "uploadUrl": "",
@@ -1946,7 +1937,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v52.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v53.apk",
  "egressProbe": {
   "enabled": true,
   "mode": "sample",
