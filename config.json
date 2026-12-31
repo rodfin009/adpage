@@ -1,5 +1,5 @@
 {
- "configVersion": 81,
+ "configVersion": 82,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -124,7 +124,7 @@
  "smartCore": {
   "enabled": true,
   "explore": 0.1,
-  "power": 4,
+  "power": 8,
   "forgetAt": 500
  },
  "countryCore": {
@@ -1815,7 +1815,7 @@
   "forgetAt": 500,
   "minShare": 0.001,
   "maxShare": 0.25,
-  "boostScale": 320,
+  "boostScale": 160,
   "readyTargetMult": 2.0,
   "protocolWeights": {},
   "countryWeights": {},
