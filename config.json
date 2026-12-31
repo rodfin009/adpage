@@ -1,5 +1,5 @@
 {
- "configVersion": 50,
+ "configVersion": 51,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -97,7 +97,7 @@
   ],
   "aliveRecheckMin": 30,
   "readyExpiryMin": 30,
-  "schedulerSec": 30,
+  "schedulerSec": 5,
   "builtinFirst": true,
   "categoryBoost": [
    0,
