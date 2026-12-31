@@ -1,5 +1,5 @@
 {
- "configVersion": 68,
+ "configVersion": 69,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -97,7 +97,7 @@
    1440
   ],
   "aliveRecheckMin": 30,
-  "readyExpiryMin": 60,
+  "readyExpiryMin": 30,
   "schedulerSec": 30,
   "builtinFirst": true,
   "categoryBoost": [
@@ -107,7 +107,7 @@
    0,
    -300
   ],
-  "connectTimeoutMs": 2500,
+  "connectTimeoutMs": 4000,
   "handshakeTimeoutMs": 5000,
   "batchCap": 0,
   "coordinators": 16,
