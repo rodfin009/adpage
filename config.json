@@ -1,5 +1,5 @@
 {
- "configVersion": 80,
+ "configVersion": 81,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -1810,12 +1810,12 @@
  ],
  "sourceCore": {
   "enabled": true,
-  "explore": 0.02,
+  "explore": 0.1,
   "power": 4,
   "forgetAt": 500,
   "minShare": 0.001,
   "maxShare": 0.25,
-  "boostScale": 160,
+  "boostScale": 320,
   "readyTargetMult": 2.0,
   "protocolWeights": {},
   "countryWeights": {},
