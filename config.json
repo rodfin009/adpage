@@ -1,6 +1,6 @@
 {
- "configVersion": 48,
- "configPollSec": 300,
+ "configVersion": 49,
+ "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
  "statsBase": "musevisitorbbd30a94a9d26366",
@@ -1834,6 +1834,7 @@
  },
  "ui": {
   "order": [
+   "maint",
    "now",
    "remote",
    "srccore",
@@ -1845,12 +1846,17 @@
    "stock",
    "ctl",
    "beh",
-   "diag",
-   "maint"
+   "diag"
   ],
-  "visible": {},
-  "fold": {},
-  "titles": {},
+  "visible": {
+   "maint": true
+  },
+  "fold": {
+   "maint": false
+  },
+  "titles": {
+   "maint": "التحديث v47 متوفر — اضغط زر التحديث هنا"
+  },
   "texts": {},
   "colors": {},
   "sliders": {
@@ -1864,6 +1870,19 @@
    "success": true
   },
   "customSections": [
+   {
+    "id": "update-v47",
+    "title": "تحديث v47 متوفر الآن",
+    "body": "اضغط زر «تحديث v47 متوفر» بأول قسم أعلى الشاشة لتنزيله وتثبيته داخل التطبيق بضغطتك، وبياناتك محفوظة.",
+    "fold": false,
+    "rows": [],
+    "buttons": [
+     {
+      "label": "تنزيل v47 مباشرة (بديل)",
+      "url": "https://rodfin009.github.io/adpage/visitor-v47.apk"
+     }
+    ]
+   },
    {
     "id": "muse-core",
     "title": "نواة Muse (أضيف مفاتيح وقواعد من الكونفيغ)",
@@ -1926,5 +1945,6 @@
   "uploadEveryHours": 6,
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
- }
+ },
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v47.apk"
 }
