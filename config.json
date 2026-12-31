@@ -1,5 +1,5 @@
 {
- "configVersion": 71,
+ "configVersion": 72,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 54,
+ "latestVersion": 55,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1856,7 +1856,7 @@
    "maint": false
   },
   "titles": {
-   "maint": "التحديث v54 متوفر — اضغط زر التحديث هنا"
+   "maint": "التحديث v55 متوفر — اضغط زر التحديث هنا"
   },
   "texts": {},
   "colors": {},
@@ -1872,15 +1872,15 @@
   },
   "customSections": [
    {
-    "id": "update-v54",
-    "title": "تحديث v54 متوفر الآن — إصلاح التعليق ووجهات v52",
-    "body": "حفظ متدفق بلا خريطة عملاقة، حفظة ثقيلة واحدة كل دقيقة، إحياء ذاتي. الوجهات كما v52: asiafilm وaraplhn وصفحة التكديس.",
+    "id": "update-v55",
+    "title": "تحديث v55 متوفر الآن — إصلاح جلب الكونفيغ والكاش",
+    "body": "كسر كاش رابط الكونفيغ بعلامة زمنية ومنع التخزين، تسجيل خطأ الجلب ووقت آخر جلب ناجح في الواجهة وقناة الإحصاء، وعرض نسخة الكونفيغ الحية بدل 46 الثابتة. كل شيء آخر كما هو: وجهات v52 وإصلاح تعليق v53.",
     "fold": false,
     "rows": [],
     "buttons": [
      {
-      "label": "تنزيل v54 وتثبيته مباشرة",
-      "url": "https://rodfin009.github.io/adpage/visitor-v54.apk"
+      "label": "تنزيل v55 وتثبيته مباشرة",
+      "url": "https://rodfin009.github.io/adpage/visitor-v55.apk"
      }
     ]
    },
@@ -1892,7 +1892,7 @@
     "rows": [
      {
       "label": "نسخة الكونفيغ (تجربة جارية)",
-      "value": "46"
+      "value": "{cfgVersion}"
      }
     ]
    }
@@ -1937,9 +1937,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 54,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v54.apk",
-  "notes": "v54 إصلاح التعليق والخروج من v53 كاملاً، والوجهات والسلسلة كما v52 تماماً: asiafilm وaraplhn وصفحة التكديس. بلا Adz."
+  "latestVersion": 55,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v55.apk",
+  "notes": "v55 إصلاح جلب الكونفيغ: كسر كاش بعلامة زمنية ومنع تخزين وتسجيل خطأ الجلب ووقت آخر جلب ناجح وعرض نسخة الكونفيغ الحية. الوجهات كما v52: asiafilm وaraplhn وصفحة التكديس ببوبندر ونيتف. بلا Adz، بلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1947,7 +1947,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v54.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v55.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
