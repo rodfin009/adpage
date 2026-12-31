@@ -1,5 +1,5 @@
 {
- "configVersion": 58,
+ "configVersion": 59,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -68,7 +68,7 @@
   "scrollIntervalMs": 450,
   "navEnabled": true,
   "scrollEnabled": true,
-  "loadTimeoutMs": 75000,
+  "loadTimeoutMs": 45000,
   "stationRetry": 0,
   "blockMedia": true,
   "blockImages": true,
@@ -1824,7 +1824,7 @@
  "tls": {
   "strictVerify": true,
   "verifyThreads": 32,
-  "verifyTimeoutMs": 6000,
+  "verifyTimeoutMs": 12000,
   "verifyCacheMin": 30
  },
  "log": {
