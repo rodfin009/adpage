@@ -1,5 +1,5 @@
 {
- "configVersion": 83,
+ "configVersion": 84,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 58,
+ "latestVersion": 59,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1937,9 +1937,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 58,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v58.apk",
-  "notes": "v58: تبويبان من فوق (الهاتف / السيرفر)، إحصائيات السيرفر في تبويبه وحده، مزامنة إعدادات حية مع قاعدة السيرفر المركزية (يدك اليدوية أعلى دائماً)، زر تصفير قاعدة الهاتف بضغطتك ثم تشغيل. البلدان والوجهات كما هي، بلا نقر إعلانات."
+  "latestVersion": 59,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v59.apk",
+  "notes": "v59: إحصائيات سيرفر أغنى (فشل، فاحصون عاملون، مفحوص/حي/ميت، مرشحون، حجوزات مرفوضة، ذاكرة، مدة تشغيل، آخر خطأ)، إصلاح مهلة جلب إحصائيات السيرفر (30 ثانية + إعادة محاولة)، وإصلاح عدّادات الهاتف بعد التصفير (إعادة بناء المرشحين من المصادر المحفوظة فوراً). السيرفر 20 مساراً. البلدان والوجهات كما هي، بلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1947,7 +1947,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v58.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v59.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
