@@ -1,5 +1,5 @@
 {
- "configVersion": 76,
+ "configVersion": 77,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -85,7 +85,7 @@
   "newBoostA": 180,
   "newBoostB": 140,
   "newBoostC": 30,
-  "winnerBoost": 120,
+  "winnerBoost": 300,
   "deadPenalty": 40,
   "forceBoost": 0,
   "cooledPenalty": 150,
