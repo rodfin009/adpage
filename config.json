@@ -1,5 +1,5 @@
 {
- "configVersion": 44,
+ "configVersion": 45,
  "configPollSec": 300,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 44,
+ "latestVersion": 45,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -57,7 +57,8 @@
    "stack"
   ],
   "consecNetFailLimit": 2,
-  "perStationCooldown": true
+  "perStationCooldown": true,
+  "cooldownHoursByDest": {}
  },
  "visit": {
   "dwellOverrideMs": null,
@@ -66,7 +67,13 @@
   "scrollStepPx": 140,
   "scrollIntervalMs": 450,
   "navEnabled": true,
-  "scrollEnabled": true
+  "scrollEnabled": true,
+  "loadTimeoutMs": 45000,
+  "stationRetry": 0,
+  "blockMedia": true,
+  "blockImages": false,
+  "webDestroyEvery": 20,
+  "laneBirthGate": 2
  },
  "checking": {
   "fetchFreshSec": 60,
@@ -88,9 +95,30 @@
    360,
    1440
   ],
-  "aliveRecheckMin": 10,
-  "readyExpiryMin": 10,
-  "schedulerSec": 30
+  "aliveRecheckMin": 30,
+  "readyExpiryMin": 30,
+  "schedulerSec": 30,
+  "builtinFirst": true,
+  "categoryBoost": [
+   0,
+   300,
+   150,
+   0,
+   -300
+  ],
+  "connectTimeoutMs": 2500,
+  "handshakeTimeoutMs": 5000,
+  "batchCap": 0,
+  "coordinators": 16,
+  "queueMult": 3,
+  "readyCap": 4000,
+  "readyTopK": 40,
+  "reportSec": 60,
+  "protocols": {
+   "http": true,
+   "socks5": true,
+   "socks4": false
+  }
  },
  "smartCore": {
   "enabled": true,
@@ -1792,5 +1820,46 @@
   "countryWeights": {},
   "sourceWeights": {},
   "disabledSources": []
+ },
+ "tls": {
+  "strictVerify": true,
+  "verifyThreads": 32,
+  "verifyTimeoutMs": 6000,
+  "verifyCacheMin": 30
+ },
+ "log": {
+  "enabled": true
+ },
+ "ui": {
+  "order": [
+   "now",
+   "remote",
+   "srccore",
+   "failreasons",
+   "blocks",
+   "smart",
+   "ctry",
+   "countries",
+   "stock",
+   "ctl",
+   "beh",
+   "diag",
+   "maint"
+  ],
+  "visible": {},
+  "fold": {},
+  "titles": {},
+  "texts": {},
+  "colors": {},
+  "sliders": {
+   "viewsMax": 100,
+   "testersMax": 10000
+  },
+  "columns": {
+   "sent": true,
+   "loaded": true,
+   "fails": true,
+   "success": true
+  }
  }
 }
