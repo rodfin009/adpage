@@ -1,5 +1,5 @@
 {
- "configVersion": 43,
+ "configVersion": 44,
  "configPollSec": 300,
  "dwellMs": 35000,
  "enabled": true,
@@ -107,216 +107,8 @@
   {
    "tier": "A",
    "proto": "http",
-   "url": "https://free-proxy-list.net/api/us-proxy-protocol.txt",
-   "order": 0,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://free-proxy-list.net/api/uk-proxy-protocol.txt",
-   "order": 1,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://free-proxy-list.net/api/socks-proxy.txt",
-   "order": 2,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=us&format=txt",
-   "order": 3,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=gb&format=txt",
-   "order": 4,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=au&format=txt",
-   "order": 5,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=ca&format=txt",
-   "order": 6,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=de&format=txt",
-   "order": 7,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://proxmint.com/api/free-proxies?protocol=socks5&country=us&format=txt",
-   "order": 8,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://proxmint.com/api/free-proxies?protocol=socks5&country=de&format=txt",
-   "order": 9,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=fr&format=txt",
-   "order": 10,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt",
-   "order": 11,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks4",
-   "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt",
-   "order": 12,
-   "category": 1,
-   "enabled": false
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt",
-   "order": 13,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
-   "order": 14,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks4",
-   "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt",
-   "order": 15,
-   "category": 1,
-   "enabled": false
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
-   "order": 16,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/us.txt",
-   "order": 17,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/gb.txt",
-   "order": 18,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/au.txt",
-   "order": 19,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/ca.txt",
-   "order": 20,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/de.txt",
-   "order": 21,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxy-scraper.de/https.txt",
-   "order": 22,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://proxy-scraper.de/socks5.txt",
-   "order": 23,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/https.txt",
-   "order": 24,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/socks5.txt",
-   "order": 25,
-   "category": 1,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
    "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/us/http.txt",
-   "order": 26,
+   "order": 0,
    "category": 2,
    "enabled": true
   },
@@ -324,7 +116,7 @@
    "tier": "A",
    "proto": "socks5",
    "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/us/socks5.txt",
-   "order": 27,
+   "order": 1,
    "category": 2,
    "enabled": true
   },
@@ -332,7 +124,7 @@
    "tier": "A",
    "proto": "http",
    "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=us",
-   "order": 28,
+   "order": 2,
    "category": 2,
    "enabled": true
   },
@@ -340,7 +132,7 @@
    "tier": "A",
    "proto": "socks5",
    "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=socks5&proxy_format=protocolipport&format=text&country=us",
-   "order": 29,
+   "order": 3,
    "category": 2,
    "enabled": true
   },
@@ -348,7 +140,7 @@
    "tier": "A",
    "proto": "http",
    "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=US",
-   "order": 30,
+   "order": 4,
    "category": 2,
    "enabled": true
   },
@@ -356,7 +148,7 @@
    "tier": "A",
    "proto": "socks5",
    "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=socks5&country=US",
-   "order": 31,
+   "order": 5,
    "category": 2,
    "enabled": true
   },
@@ -364,7 +156,7 @@
    "tier": "A",
    "proto": "http",
    "url": "https://www.proxy-list.download/api/v1/get?type=https&country=US",
-   "order": 32,
+   "order": 6,
    "category": 2,
    "enabled": true
   },
@@ -372,55 +164,7 @@
    "tier": "A",
    "proto": "socks5",
    "url": "https://www.proxy-list.download/api/v1/get?type=socks5&country=US",
-   "order": 33,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=US",
-   "order": 34,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=socks5&country=US",
-   "order": 35,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://proxyspace.pro/country/us/http.txt",
-   "order": 36,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/us/socks5.txt",
-   "order": 37,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=us&scheme=1&limit=1000",
-   "order": 38,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=socks5&country=us&scheme=1&limit=1000",
-   "order": 39,
+   "order": 7,
    "category": 2,
    "enabled": true
   },
@@ -428,7 +172,7 @@
    "tier": "B",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/US/proxies.txt",
-   "order": 40,
+   "order": 8,
    "category": 2,
    "enabled": true
   },
@@ -436,7 +180,7 @@
    "tier": "B",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/US.txt",
-   "order": 41,
+   "order": 9,
    "category": 2,
    "enabled": true
   },
@@ -444,7 +188,7 @@
    "tier": "B",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/US/https.txt",
-   "order": 42,
+   "order": 10,
    "category": 2,
    "enabled": true
   },
@@ -452,679 +196,23 @@
    "tier": "B",
    "proto": "socks5",
    "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/US/socks5.txt",
-   "order": 43,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/gb/http.txt",
-   "order": 44,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/gb/socks5.txt",
-   "order": 45,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=gb",
-   "order": 46,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=GB",
-   "order": 47,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://www.proxy-list.download/api/v1/get?type=https&country=GB",
-   "order": 48,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=GB",
-   "order": 49,
+   "order": 11,
    "category": 2,
    "enabled": true
   },
   {
    "tier": "B",
    "proto": "http",
-   "url": "https://proxyspace.pro/country/gb/http.txt",
-   "order": 50,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/gb/socks5.txt",
-   "order": 51,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=gb&scheme=1&limit=1000",
-   "order": 52,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/GB/proxies.txt",
-   "order": 53,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/GB/https.txt",
-   "order": 54,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/au/http.txt",
-   "order": 55,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/au/socks5.txt",
-   "order": 56,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=au",
-   "order": 57,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=AU",
-   "order": 58,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=AU",
-   "order": 59,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://proxyspace.pro/country/au/http.txt",
-   "order": 60,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/au/socks5.txt",
-   "order": 61,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=au&scheme=1&limit=1000",
-   "order": 62,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/AU/proxies.txt",
-   "order": 63,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/AU.txt",
-   "order": 64,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AU/https.txt",
-   "order": 65,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/ca/http.txt",
-   "order": 66,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/ca/socks5.txt",
-   "order": 67,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=ca",
-   "order": 68,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=CA",
-   "order": 69,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=socks5&country=CA",
-   "order": 70,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=CA",
-   "order": 71,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://proxyspace.pro/country/ca/http.txt",
-   "order": 72,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/ca/socks5.txt",
-   "order": 73,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=ca&scheme=1&limit=1000",
-   "order": 74,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/CA/proxies.txt",
-   "order": 75,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/CA.txt",
-   "order": 76,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/CA/https.txt",
-   "order": 77,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/de/http.txt",
-   "order": 78,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/de/socks5.txt",
-   "order": 79,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=de",
-   "order": 80,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=DE",
-   "order": 81,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "socks5",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=socks5&country=DE",
-   "order": 82,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://www.proxy-list.download/api/v1/get?type=https&country=DE",
-   "order": 83,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=DE",
-   "order": 84,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://proxyspace.pro/country/de/http.txt",
-   "order": 85,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/de/socks5.txt",
-   "order": 86,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=de&scheme=1&limit=1000",
-   "order": 87,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=socks5&country=de&scheme=1&limit=1000",
-   "order": 88,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/DE/proxies.txt",
-   "order": 89,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/DE/https.txt",
-   "order": 90,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/ae/http.txt",
-   "order": 91,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=ae",
-   "order": 92,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=AE",
-   "order": 93,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=AE",
-   "order": 94,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/ae/socks5.txt",
-   "order": 95,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/AE.txt",
-   "order": 96,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/fr/http.txt",
-   "order": 97,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=fr",
-   "order": 98,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=FR",
-   "order": 99,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://www.proxy-list.download/api/v1/get?type=https&country=FR",
-   "order": 100,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=FR",
-   "order": 101,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://proxyspace.pro/country/fr/http.txt",
-   "order": 102,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/fr/socks5.txt",
-   "order": 103,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/FR.txt",
-   "order": 104,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/FR/https.txt",
-   "order": 105,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/sa/http.txt",
-   "order": 106,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=sa",
-   "order": 107,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=SA",
-   "order": 108,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/sa/socks5.txt",
-   "order": 109,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/es/http.txt",
-   "order": 110,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=es",
-   "order": 111,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=ES",
-   "order": 112,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=ES",
-   "order": 113,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://proxyspace.pro/country/es/http.txt",
-   "order": 114,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/es/socks5.txt",
-   "order": 115,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/ES/proxies.txt",
-   "order": 116,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/ES.txt",
-   "order": 117,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/ES/https.txt",
-   "order": 118,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/it/http.txt",
-   "order": 119,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=it",
-   "order": 120,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=IT",
-   "order": 121,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "A",
-   "proto": "http",
-   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=IT",
-   "order": 122,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://proxyspace.pro/country/it/http.txt",
-   "order": 123,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "socks5",
-   "url": "https://proxyspace.pro/country/it/socks5.txt",
-   "order": 124,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/IT.txt",
-   "order": 125,
-   "category": 2,
-   "enabled": true
-  },
-  {
-   "tier": "B",
-   "proto": "http",
-   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/IT/https.txt",
-   "order": 126,
-   "category": 2,
+   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/us.txt",
+   "order": 12,
+   "category": 1,
    "enabled": true
   },
   {
    "tier": "B",
    "proto": "socks5",
    "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt",
-   "order": 127,
+   "order": 13,
    "category": 3,
    "enabled": true
   },
@@ -1132,56 +220,968 @@
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/US/data.txt",
-   "order": 128,
+   "order": 14,
    "category": 4,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/gb/http.txt",
+   "order": 15,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=gb",
+   "order": 16,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=GB",
+   "order": 17,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/GB/proxies.txt",
+   "order": 18,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/GB/https.txt",
+   "order": 19,
+   "category": 2,
    "enabled": true
   },
   {
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/GB/data.txt",
-   "order": 129,
+   "order": 20,
    "category": 4,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/au/http.txt",
+   "order": 21,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=au",
+   "order": 22,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=AU",
+   "order": 23,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/AU/proxies.txt",
+   "order": 24,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/AU.txt",
+   "order": 25,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/AU/https.txt",
+   "order": 26,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/ca/http.txt",
+   "order": 27,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=ca",
+   "order": 28,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=CA",
+   "order": 29,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/CA/proxies.txt",
+   "order": 30,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/CA.txt",
+   "order": 31,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/CA/https.txt",
+   "order": 32,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/de/http.txt",
+   "order": 33,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=de",
+   "order": 34,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=DE",
+   "order": 35,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/DE/proxies.txt",
+   "order": 36,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/DE/https.txt",
+   "order": 37,
+   "category": 2,
    "enabled": true
   },
   {
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/DE/data.txt",
-   "order": 130,
+   "order": 38,
    "category": 4,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/ae/http.txt",
+   "order": 39,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=ae",
+   "order": 40,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=AE",
+   "order": 41,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/AE.txt",
+   "order": 42,
+   "category": 2,
    "enabled": true
   },
   {
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/AE/data.txt",
-   "order": 131,
+   "order": 43,
    "category": 4,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/fr/http.txt",
+   "order": 44,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=fr",
+   "order": 45,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=FR",
+   "order": 46,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/FR.txt",
+   "order": 47,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/FR/https.txt",
+   "order": 48,
+   "category": 2,
    "enabled": true
   },
   {
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/FR/data.txt",
-   "order": 132,
+   "order": 49,
    "category": 4,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/sa/http.txt",
+   "order": 50,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=sa",
+   "order": 51,
+   "category": 2,
    "enabled": true
   },
   {
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/SA/data.txt",
-   "order": 133,
+   "order": 52,
    "category": 4,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/es/http.txt",
+   "order": 53,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=es",
+   "order": 54,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=ES",
+   "order": 55,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/countries/ES/proxies.txt",
+   "order": 56,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/ES.txt",
+   "order": 57,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/ES/https.txt",
+   "order": 58,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/it/http.txt",
+   "order": 59,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&protocol=https&proxy_format=ipport&format=text&country=it",
+   "order": 60,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=https&country=IT",
+   "order": 61,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/FusionProxies/free-proxy-list/main/proxies/countries/IT.txt",
+   "order": 62,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/vmheaven/VMHeaven.io-Free-Proxy-List/main/Country/IT/https.txt",
+   "order": 63,
+   "category": 2,
    "enabled": true
   },
   {
    "tier": "C",
    "proto": "http",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/IT/data.txt",
-   "order": 134,
+   "order": 64,
    "category": 4,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=US",
+   "order": 65,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=DE",
+   "order": 66,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=FR",
+   "order": 67,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=GB",
+   "order": 68,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=ES",
+   "order": 69,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=CA",
+   "order": 70,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=IT",
+   "order": 71,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=AU",
+   "order": 72,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=SA",
+   "order": 73,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=http,https&country=AE",
+   "order": 74,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://proxylist.geonode.com/api/proxy-list?limit=500&page=1&sort_by=lastChecked&sort_type=desc&protocols=socks5&country=US",
+   "order": 75,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=us&format=txt",
+   "order": 76,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=gb&format=txt",
+   "order": 77,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=au&format=txt",
+   "order": 78,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=ca&format=txt",
+   "order": 79,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=de&format=txt",
+   "order": 80,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://proxmint.com/api/free-proxies?protocol=socks5&country=us&format=txt",
+   "order": 81,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://proxmint.com/api/free-proxies?protocol=socks5&country=de&format=txt",
+   "order": 82,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://free-proxy-list.net/api/us-proxy-protocol.txt",
+   "order": 83,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://free-proxy-list.net/api/uk-proxy-protocol.txt",
+   "order": 84,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/gb.txt",
+   "order": 85,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/au.txt",
+   "order": 86,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/ca.txt",
+   "order": 87,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/maximilianfeix/free-proxy-list/main/countries/de.txt",
+   "order": 88,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt",
+   "order": 89,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks4",
+   "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks4.txt",
+   "order": 90,
+   "category": 1,
+   "enabled": false
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
+   "order": 91,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt",
+   "order": 92,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks4",
+   "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt",
+   "order": 93,
+   "category": 1,
+   "enabled": false
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt",
+   "order": 94,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/https.txt",
+   "order": 95,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://raw.githubusercontent.com/mmpx12/proxy-list/master/socks5.txt",
+   "order": 96,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxmint.com/api/free-proxies?protocol=http&country=fr&format=txt",
+   "order": 97,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://www.proxy-list.download/api/v1/get?type=https&country=GB",
+   "order": 98,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=socks5&country=CA",
+   "order": 99,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://hproxy.com/api/proxy-list?format=txt&protocol=socks5&country=DE",
+   "order": 100,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://www.proxy-list.download/api/v1/get?type=https&country=DE",
+   "order": 101,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://www.proxy-list.download/api/v1/get?type=https&country=FR",
+   "order": 102,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/gb/socks5.txt",
+   "order": 103,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/de/socks5.txt",
+   "order": 104,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/au/socks5.txt",
+   "order": 105,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://raw.githubusercontent.com/databay-labs/free-proxy-list/master/by-country/ca/socks5.txt",
+   "order": 106,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://free-proxy-list.net/api/socks-proxy.txt",
+   "order": 107,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "http",
+   "url": "https://proxy-scraper.de/https.txt",
+   "order": 108,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "A",
+   "proto": "socks5",
+   "url": "https://proxy-scraper.de/socks5.txt",
+   "order": 109,
+   "category": 1,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/us/http.txt",
+   "order": 110,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/us/socks5.txt",
+   "order": 111,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/gb/http.txt",
+   "order": 112,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/gb/socks5.txt",
+   "order": 113,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/au/http.txt",
+   "order": 114,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/au/socks5.txt",
+   "order": 115,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/ca/http.txt",
+   "order": 116,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/ca/socks5.txt",
+   "order": 117,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/de/http.txt",
+   "order": 118,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/de/socks5.txt",
+   "order": 119,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/ae/socks5.txt",
+   "order": 120,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/fr/http.txt",
+   "order": 121,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/fr/socks5.txt",
+   "order": 122,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/sa/socks5.txt",
+   "order": 123,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/es/http.txt",
+   "order": 124,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/es/socks5.txt",
+   "order": 125,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://proxyspace.pro/country/it/http.txt",
+   "order": 126,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://proxyspace.pro/country/it/socks5.txt",
+   "order": 127,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=us&scheme=1&limit=1000",
+   "order": 128,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=gb&scheme=1&limit=1000",
+   "order": 129,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=au&scheme=1&limit=1000",
+   "order": 130,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=ca&scheme=1&limit=1000",
+   "order": 131,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "http",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=http&country=de&scheme=1&limit=1000",
+   "order": 132,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=socks5&country=us&scheme=1&limit=1000",
+   "order": 133,
+   "category": 2,
+   "enabled": true
+  },
+  {
+   "tier": "B",
+   "proto": "socks5",
+   "url": "https://freeproxylist.site/api/v1/export?format=txt&protocol=socks5&country=de&scheme=1&limit=1000",
+   "order": 134,
+   "category": 2,
    "enabled": true
   },
   {
