@@ -1,5 +1,5 @@
 {
- "configVersion": 78,
+ "configVersion":79,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -1961,6 +1961,6 @@
  "innerCore": {
   "enabled": true,
   "blockSent": 300,
-  "resetSeq": 1
+  "resetSeq":2
  }
 }
