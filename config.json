@@ -1,6 +1,7 @@
 {
- "configVersion": 66,
+ "configVersion": 67,
  "configPollSec": 60,
+ "cooldownHours": 1,
  "dwellMs": 35000,
  "enabled": true,
  "statsBase": "musevisitorbbd30a94a9d26366",
@@ -106,7 +107,7 @@
    0,
    -300
   ],
-  "connectTimeoutMs": 4000,
+  "connectTimeoutMs": 2500,
   "handshakeTimeoutMs": 5000,
   "batchCap": 0,
   "coordinators": 16,
