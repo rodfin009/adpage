@@ -1,5 +1,5 @@
 {
- "configVersion": 51,
+ "configVersion": 52,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -86,7 +86,7 @@
   "newBoostC": 30,
   "winnerBoost": 120,
   "deadPenalty": 40,
-  "forceBoost": 600,
+  "forceBoost": 0,
   "cooledPenalty": 150,
   "cooledAllPenalty": 200,
   "deadBackoffMin": [
@@ -113,7 +113,7 @@
   "queueMult": 3,
   "readyCap": 4000,
   "readyTopK": 40,
-  "reportSec": 60,
+  "reportSec": 15,
   "protocols": {
    "http": true,
    "socks5": true,
