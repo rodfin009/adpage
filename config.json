@@ -1,5 +1,5 @@
 {
- "configVersion":79,
+ "configVersion": 80,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -1810,7 +1810,7 @@
  ],
  "sourceCore": {
   "enabled": true,
-  "explore": 0.1,
+  "explore": 0.02,
   "power": 4,
   "forgetAt": 500,
   "minShare": 0.001,
@@ -1961,6 +1961,6 @@
  "innerCore": {
   "enabled": true,
   "blockSent": 300,
-  "resetSeq":2
+  "resetSeq": 2
  }
 }
