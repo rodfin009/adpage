@@ -1,7 +1,7 @@
 {
- "configVersion": 67,
+ "configVersion": 68,
  "configPollSec": 60,
- "cooldownHours": 1,
+ "cooldownHours": 24,
  "dwellMs": 35000,
  "enabled": true,
  "statsBase": "musevisitorbbd30a94a9d26366",
@@ -97,7 +97,7 @@
    1440
   ],
   "aliveRecheckMin": 30,
-  "readyExpiryMin": 30,
+  "readyExpiryMin": 60,
   "schedulerSec": 30,
   "builtinFirst": true,
   "categoryBoost": [
