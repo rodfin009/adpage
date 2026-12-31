@@ -1,5 +1,5 @@
 {
- "configVersion": 47,
+ "configVersion": 48,
  "configPollSec": 300,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 46,
+ "latestVersion": 47,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1917,8 +1917,14 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 46,
-  "apkUrl": "",
-  "notes": "v46 محرك قواعد وتحديث داخلي بموافقتك"
+  "latestVersion": 47,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v47.apk",
+  "notes": "v47 إصلاح حفظ التاريخ: ثلاثة ملفات واضحة حي وميت وعام، نسخ دوّارة وحفظ قسري مزدوج"
+ },
+ "hist": {
+  "uploadUrl": "",
+  "uploadEveryHours": 6,
+  "chunkBytes": 65536,
+  "maxBytesPerDay": 33554432
  }
 }
