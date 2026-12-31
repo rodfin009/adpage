@@ -1,5 +1,5 @@
 {
- "configVersion": 56,
+ "configVersion": 57,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 50,
+ "latestVersion": 51,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1855,7 +1855,7 @@
    "maint": false
   },
   "titles": {
-   "maint": "التحديث v50 متوفر — اضغط زر التحديث هنا"
+   "maint": "التحديث v51 متوفر — اضغط زر التحديث هنا"
   },
   "texts": {},
   "colors": {},
@@ -1871,9 +1871,9 @@
   },
   "customSections": [
    {
-    "id": "update-v50",
-    "title": "تحديث v50 متوفر الآن",
-    "body": "أُعيد تعريف فُحص منهم بعد نتيجة الفحص كما قبل v49 بلا قفزة عدّ، وأُضيفت نسبة المفحوص التراكمي من كل المرشحين. اضغط زر التحديث داخل التطبيق، وبياناتك محفوظة.",
+    "id": "update-v51",
+    "title": "تحديث v51 متوفر الآن",
+    "body": "المميز أول فحص فقط ولا يتحرك بإعادة معروف، والتراكمي كل فحص منجز شامل إعادة المعروف ولا ينقص أبداً.",
     "fold": false,
     "rows": [],
     "buttons": [
@@ -1936,9 +1936,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 50,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v50.apk",
-  "notes": "v50 إعادة تعريف فُحص منهم بعد نتيجة الفحص كما قبل v49، ونسبة للتراكمي من كل المرشحين"
+  "latestVersion": 51,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v51.apk",
+  "notes": "v51 المميز يبقى مميزاً فعلاً: أول فحص فقط، والتراكمي كل فحص شامل إعادة المعروف ولا ينقص، ونسبته من كل المرشحين"
  },
  "hist": {
   "uploadUrl": "",
@@ -1946,5 +1946,5 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v50.apk"
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v51.apk"
 }
