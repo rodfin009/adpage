@@ -1,5 +1,5 @@
 {
- "configVersion": 65,
+ "configVersion": 66,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -106,7 +106,7 @@
    0,
    -300
   ],
-  "connectTimeoutMs": 2500,
+  "connectTimeoutMs": 4000,
   "handshakeTimeoutMs": 5000,
   "batchCap": 0,
   "coordinators": 16,
