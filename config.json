@@ -1,5 +1,5 @@
 {
- "configVersion": 49,
+ "configVersion": 50,
  "configPollSec": 60,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 47,
+ "latestVersion": 48,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1871,15 +1871,15 @@
   },
   "customSections": [
    {
-    "id": "update-v47",
-    "title": "تحديث v47 متوفر الآن",
-    "body": "اضغط زر «تحديث v47 متوفر» بأول قسم أعلى الشاشة لتنزيله وتثبيته داخل التطبيق بضغطتك، وبياناتك محفوظة.",
+    "id": "update-v48",
+    "title": "تحديث v48 — تثبيت يدوي مرة واحدة",
+    "body": "محدّث v46 الداخلي كان مكسوراً فلا يثبت من الزر. اضغط زر التنزيل المباشر وثبّت v48 مرة واحدة، وبياناتك محفوظة، وبعدها التحديثات من داخل التطبيق تعمل.",
     "fold": false,
     "rows": [],
     "buttons": [
      {
-      "label": "تنزيل v47 مباشرة (بديل)",
-      "url": "https://rodfin009.github.io/adpage/visitor-v47.apk"
+      "label": "تنزيل v48 وتثبيته مباشرة",
+      "url": "https://rodfin009.github.io/adpage/visitor-v48.apk"
      }
     ]
    },
@@ -1936,9 +1936,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 47,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v47.apk",
-  "notes": "v47 إصلاح حفظ التاريخ: ثلاثة ملفات واضحة حي وميت وعام، نسخ دوّارة وحفظ قسري مزدوج"
+  "latestVersion": 48,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v48.apk",
+  "notes": "v48 إصلاح التحديث الداخلي وحفظ التاريخ بثلاثة ملفات حي وميت وعام"
  },
  "hist": {
   "uploadUrl": "",
@@ -1946,5 +1946,5 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v47.apk"
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v48.apk"
 }
