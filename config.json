@@ -1,5 +1,5 @@
 {
- "configVersion": 45,
+ "configVersion": 46,
  "configPollSec": 300,
  "dwellMs": 35000,
  "enabled": true,
@@ -8,7 +8,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 45,
+ "latestVersion": 46,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1828,7 +1828,9 @@
   "verifyCacheMin": 30
  },
  "log": {
-  "enabled": true
+  "enabled": true,
+  "uploadUrl": "",
+  "uploadMaxBytes": 65536
  },
  "ui": {
   "order": [
@@ -1860,6 +1862,63 @@
    "loaded": true,
    "fails": true,
    "success": true
+  },
+  "customSections": [
+   {
+    "id": "muse-core",
+    "title": "نواة Muse (أضيف مفاتيح وقواعد من الكونفيغ)",
+    "body": "قاعدة رياض مفعلة: حي فحصاً فشل زيارة ← فحص حي فوري صارم ← إن حي إعادة المحطة فوراً وإن ميت تباعد. أضيف مفاتيح وقواعد وعدّادات وأقساماً جديدة من الكونفيغ بلا نسخة.",
+    "fold": false,
+    "rows": [
+     {
+      "label": "نسخة الكونفيغ (تجربة جارية)",
+      "value": "46"
+     }
+    ]
+   }
+  ]
+ },
+ "rules": [
+  {
+   "id": "riyad-recheck-retry",
+   "event": "visit_failed",
+   "action": "recheck_then_retry",
+   "enabled": true,
+   "priority": 100,
+   "params": {
+    "max": "2"
+   }
+  },
+  {
+   "id": "count-station-fail",
+   "event": "station_failed",
+   "action": "counter",
+   "enabled": true,
+   "priority": 10,
+   "params": {
+    "name": "stationFailsV46",
+    "by": "1"
+   }
+  },
+  {
+   "id": "count-recheck-alive",
+   "event": "check_alive",
+   "action": "counter",
+   "enabled": true,
+   "priority": 10,
+   "params": {
+    "name": "checkAliveV46",
+    "by": "1"
+   }
   }
+ ],
+ "ruleKeys": {
+  "coreOwner": "muse",
+  "experiment": "v46-rules"
+ },
+ "update": {
+  "latestVersion": 46,
+  "apkUrl": "",
+  "notes": "v46 محرك قواعد وتحديث داخلي بموافقتك"
  }
 }
