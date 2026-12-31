@@ -1,5 +1,5 @@
 {
- "configVersion": 72,
+ "configVersion": 73,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -96,7 +96,7 @@
    360,
    1440
   ],
-  "aliveRecheckMin": 30,
+  "aliveRecheckMin": 15,
   "readyExpiryMin": 30,
   "schedulerSec": 30,
   "builtinFirst": true,
