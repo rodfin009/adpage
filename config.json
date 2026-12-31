@@ -1,5 +1,5 @@
 {
- "configVersion": 73,
+ "configVersion": 74,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -96,7 +96,7 @@
    360,
    1440
   ],
-  "aliveRecheckMin": 15,
+  "aliveRecheckMin": 30,
   "readyExpiryMin": 30,
   "schedulerSec": 30,
   "builtinFirst": true,
@@ -113,7 +113,7 @@
   "coordinators": 16,
   "queueMult": 3,
   "readyCap": 4000,
-  "readyTopK": 12,
+  "readyTopK": 6,
   "reportSec": 15,
   "protocols": {
    "http": true,
