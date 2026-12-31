@@ -1,5 +1,5 @@
 {
- "configVersion": 74,
+ "configVersion": 75,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -79,7 +79,7 @@
  "checking": {
   "fetchFreshSec": 60,
   "fetchFullSec": 1800,
-  "fetchThreads": 4,
+  "fetchThreads": 8,
   "freshBoostA": 220,
   "freshBoostB": 180,
   "newBoostA": 180,
