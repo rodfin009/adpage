@@ -1,5 +1,5 @@
 {
- "configVersion": 82,
+ "configVersion": 83,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 56,
+ "latestVersion": 58,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1856,7 +1856,7 @@
    "maint": false
   },
   "titles": {
-   "maint": "التحديث v55 متوفر — اضغط زر التحديث هنا"
+   "maint": "التحديث v58 متوفر — تبويب سيرفر ومزامنة حية"
   },
   "texts": {},
   "colors": {},
@@ -1872,15 +1872,15 @@
   },
   "customSections": [
    {
-    "id": "update-v55",
-    "title": "تحديث v55 متوفر الآن — إصلاح جلب الكونفيغ والكاش",
-    "body": "كسر كاش رابط الكونفيغ بعلامة زمنية ومنع التخزين، تسجيل خطأ الجلب ووقت آخر جلب ناجح في الواجهة وقناة الإحصاء، وعرض نسخة الكونفيغ الحية بدل 46 الثابتة. كل شيء آخر كما هو: وجهات v52 وإصلاح تعليق v53.",
+    "id": "update-v58",
+    "title": "تحديث v58 متوفر الآن — تبويب سيرفر علوي ومزامنة حية",
+    "body": "تبويبان من فوق: الهاتف والسيرفر. إحصائيات السيرفر في تبويبه وحده. إعداداتك اليدوية تتزامن مع قاعدة السيرفر المركزية ويدك أعلى دائماً، وإعدادات السيرفر تطبق تلقائياً عند عودتك. زر تصفير قاعدة الهاتف موجود بضغطتك أنت ثم تشغيل.",
     "fold": false,
     "rows": [],
     "buttons": [
      {
-      "label": "تنزيل v55 وتثبيته مباشرة",
-      "url": "https://rodfin009.github.io/adpage/visitor-v55.apk"
+      "label": "تنزيل v58 وتثبيته مباشرة",
+      "url": "https://rodfin009.github.io/adpage/visitor-v58.apk"
      }
     ]
    },
@@ -1937,9 +1937,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 56,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v56.apk",
-  "notes": "v56 النواة الداخلية الذكية: تتعلم من كل زيارة وترتب البروكسيات والمصادر والبلدان ضمن بلدانك فقط، وتجرب متغير جوع/إمداد/اختيار واحداً كل 300 زيارة مرسلة وتحكم وتثبت أو تعيد بنفسها لحظياً بلا انتظار منبه Muse، مع سجل أحكام في الواجهة وقناة الإحصاء. الأساس إعدادات كونفيغ76. الوجهات كما v52: asiafilm وaraplhn وصفحة التكديس ببوبندر ونيتف. بلا Adz، بلا نقر إعلانات، فاحص الخروج وTLS القبلي 0%."
+  "latestVersion": 58,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v58.apk",
+  "notes": "v58: تبويبان من فوق (الهاتف / السيرفر)، إحصائيات السيرفر في تبويبه وحده، مزامنة إعدادات حية مع قاعدة السيرفر المركزية (يدك اليدوية أعلى دائماً)، زر تصفير قاعدة الهاتف بضغطتك ثم تشغيل. البلدان والوجهات كما هي، بلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1947,7 +1947,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v56.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v58.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
@@ -1962,5 +1962,10 @@
   "enabled": true,
   "blockSent": 300,
   "resetSeq": 2
- }
+ },
+ "serverStatsUrl": "https://visitor-server.enzonic.dev/stats",
+ "serverStatsPollSec": 30,
+ "settingsSyncUrl": "https://visitor-server.enzonic.dev/settings",
+ "settingsSyncToken": "f9kYCV3QkinlGftFe3RA3U0XvWZncBTafOqbkSyrVC1gK5vGxH2t9cc6M6lnkdn3",
+ "settingsSyncPollSec": 30
 }
