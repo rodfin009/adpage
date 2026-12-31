@@ -1,5 +1,5 @@
 {
- "configVersion": 69,
+ "configVersion": 70,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -108,7 +108,7 @@
    -300
   ],
   "connectTimeoutMs": 4000,
-  "handshakeTimeoutMs": 5000,
+  "handshakeTimeoutMs": 8000,
   "batchCap": 0,
   "coordinators": 16,
   "queueMult": 3,
