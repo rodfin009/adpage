@@ -1,5 +1,5 @@
 {
- "configVersion": 85,
+ "configVersion": 86,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 60,
+ "latestVersion": 61,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -80,12 +80,12 @@
   "fetchFreshSec": 60,
   "fetchFullSec": 1800,
   "fetchThreads": 4,
-  "freshBoostA": 220,
-  "freshBoostB": 180,
-  "newBoostA": 180,
-  "newBoostB": 140,
-  "newBoostC": 30,
-  "winnerBoost": 120,
+  "freshBoostA": 40,
+  "freshBoostB": 30,
+  "newBoostA": 60,
+  "newBoostB": 40,
+  "newBoostC": 10,
+  "winnerBoost": 800,
   "deadPenalty": 40,
   "forceBoost": 0,
   "cooledPenalty": 150,
@@ -113,7 +113,7 @@
   "coordinators": 16,
   "queueMult": 3,
   "readyCap": 4000,
-  "readyTopK": 40,
+  "readyTopK": 6,
   "reportSec": 15,
   "protocols": {
    "http": true,
@@ -1824,8 +1824,8 @@
  },
  "tls": {
   "strictVerify": false,
-  "verifyThreads": 32,
-  "verifyTimeoutMs": 12000,
+  "verifyThreads": 64,
+  "verifyTimeoutMs": 6000,
   "verifyCacheMin": 30
  },
  "log": {
@@ -1937,9 +1937,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 60,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v60.apk",
-  "notes": "v60: إصلاح قاعدة «منذ ضغطت تشغيل» بعد تصفير قاعدة الهاتف، تسميات صادقة (مسارات حاجزة بروكسي، بمحطة الآن، يحمّلون صفحة فعلاً، محاولات محطات)، وحجز مركزي من قاعدة Enzonic قبل أول محطة حتى لا يستعمل الهاتف بروكسي الخادم (رفض/خطأ = لا تنقّل). السيرفر: جاهز = قابل للحجز الآن فعلاً لا حي تاريخي، تسجيل فحص فوري ودفعات أصغر وحد تصيير أعلى لرفع المسارات فوق 2. البلدان والوجهات كما هي، بلا نقر إعلانات."
+  "latestVersion": 61,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v61.apk",
+  "notes": "v61: فحص المحطات الثلاث كلها باتصالات منفصلة قبل دخول المسار، TLS عادي غير صارم، والرابح المثبت أولاً. الخادم بنفس الفحص والاختيار. البلدان والوجهات كما هي، بلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1947,7 +1947,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v60.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v61.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
