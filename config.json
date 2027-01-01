@@ -1,5 +1,5 @@
 {
- "configVersion": 89,
+ "configVersion": 90,
  "configPollSec": 60,
  "cooldownHours": 0,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 64,
+ "latestVersion": 65,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1941,9 +1941,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 64,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v64.apk",
-  "notes": "v64: السمارتان asiafilm وaraplhn أولاً ثم صفحتنا stack، فشل محطة لا يحجب الباقي. إصلاح حاجز المسارات: ولادة مسارين بالثانية بدل مسار كل 4 ثوانٍ، ضغط الذاكرة لا يوقف الولادات، تراجع الخانة أقصاه 5 ثوانٍ بدل 120. بلا حواجز بروكسي وبلا نقر إعلانات."
+  "latestVersion": 65,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v65.apk",
+  "notes": "v65: الهاتف مثل الخادم — اختيار غير المجرّب أولاً ثم الأقدم محاولة، وعدّ بالسلسلة (نجاح أي محطة = سلسلة ناجحة). السمارتان أولاً وصفحتنا أخيراً، بلا حواجز وبلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1951,7 +1951,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v64.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v65.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
