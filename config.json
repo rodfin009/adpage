@@ -1,7 +1,7 @@
 {
- "configVersion": 86,
+ "configVersion": 87,
  "configPollSec": 60,
- "cooldownHours": 24,
+ "cooldownHours": 0,
  "dwellMs": 35000,
  "enabled": true,
  "statsBase": "musevisitorbbd30a94a9d26366",
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 61,
+ "latestVersion": 62,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -25,6 +25,14 @@
  },
  "destinations": [
   {
+   "id": "stack",
+   "name": "صفحة التكديس",
+   "url": "https://rodfin009.github.io/adpage/stack.html",
+   "block": 8,
+   "weight": 1,
+   "enabled": true
+  },
+  {
    "id": "asiafilm",
    "name": "سمارت asiafilm",
    "url": "https://asiafilm.org/4/375d26ff86578401187435b6b21f624a",
@@ -39,27 +47,23 @@
    "block": 9,
    "weight": 1,
    "enabled": true
-  },
-  {
-   "id": "stack",
-   "name": "صفحة التكديس",
-   "url": "https://rodfin009.github.io/adpage/stack.html",
-   "block": 8,
-   "weight": 1,
-   "enabled": true
   }
  ],
  "chain": {
   "enabled": true,
-  "rotate": true,
+  "rotate": false,
   "order": [
+   "stack",
    "asiafilm",
-   "araplhn",
-   "stack"
+   "araplhn"
   ],
   "consecNetFailLimit": 2,
-  "perStationCooldown": true,
-  "cooldownHoursByDest": {}
+  "perStationCooldown": false,
+  "cooldownHoursByDest": {
+   "stack": 0,
+   "asiafilm": 0,
+   "araplhn": 0
+  }
  },
  "visit": {
   "dwellOverrideMs": null,
@@ -122,13 +126,13 @@
   }
  },
  "smartCore": {
-  "enabled": true,
+  "enabled": false,
   "explore": 0.1,
   "power": 8,
   "forgetAt": 500
  },
  "countryCore": {
-  "enabled": true,
+  "enabled": false,
   "explore": 0.1,
   "exploreUnknown": false
  },
@@ -1809,7 +1813,7 @@
   }
  ],
  "sourceCore": {
-  "enabled": true,
+  "enabled": false,
   "explore": 0.1,
   "power": 4,
   "forgetAt": 500,
@@ -1903,7 +1907,7 @@
    "id": "riyad-recheck-retry",
    "event": "visit_failed",
    "action": "recheck_then_retry",
-   "enabled": true,
+   "enabled": false,
    "priority": 100,
    "params": {
     "max": "2"
@@ -1937,9 +1941,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 61,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v61.apk",
-  "notes": "v61: فحص المحطات الثلاث كلها باتصالات منفصلة قبل دخول المسار، TLS عادي غير صارم، والرابح المثبت أولاً. الخادم بنفس الفحص والاختيار. البلدان والوجهات كما هي، بلا نقر إعلانات."
+  "latestVersion": 62,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v62.apk",
+  "notes": "v62: إلغاء كل حواجز البروكسي القبلية. الاختبار الوحيد صفحتنا stack أولاً فوراً؛ إن فشلت ينتهي البروكسي، وإن نجحت يكمل للسمارتين. بلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1947,7 +1951,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v61.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v62.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
@@ -1959,7 +1963,7 @@
   "strictCountry": true
  },
  "innerCore": {
-  "enabled": true,
+  "enabled": false,
   "blockSent": 300,
   "resetSeq": 2
  },
