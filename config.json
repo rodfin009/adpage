@@ -1,5 +1,5 @@
 {
- "configVersion": 84,
+ "configVersion": 85,
  "configPollSec": 60,
  "cooldownHours": 24,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 59,
+ "latestVersion": 60,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -1872,15 +1872,15 @@
   },
   "customSections": [
    {
-    "id": "update-v58",
-    "title": "تحديث v58 متوفر الآن — تبويب سيرفر علوي ومزامنة حية",
+    "id": "update-v60",
+    "title": "تحديث v60 متوفر الآن — تبويب سيرفر علوي ومزامنة حية",
     "body": "تبويبان من فوق: الهاتف والسيرفر. إحصائيات السيرفر في تبويبه وحده. إعداداتك اليدوية تتزامن مع قاعدة السيرفر المركزية ويدك أعلى دائماً، وإعدادات السيرفر تطبق تلقائياً عند عودتك. زر تصفير قاعدة الهاتف موجود بضغطتك أنت ثم تشغيل.",
     "fold": false,
     "rows": [],
     "buttons": [
      {
-      "label": "تنزيل v58 وتثبيته مباشرة",
-      "url": "https://rodfin009.github.io/adpage/visitor-v58.apk"
+      "label": "تنزيل v60 وتثبيته مباشرة",
+      "url": "https://rodfin009.github.io/adpage/visitor-v60.apk"
      }
     ]
    },
@@ -1937,9 +1937,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 59,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v59.apk",
-  "notes": "v59: إحصائيات سيرفر أغنى (فشل، فاحصون عاملون، مفحوص/حي/ميت، مرشحون، حجوزات مرفوضة، ذاكرة، مدة تشغيل، آخر خطأ)، إصلاح مهلة جلب إحصائيات السيرفر (30 ثانية + إعادة محاولة)، وإصلاح عدّادات الهاتف بعد التصفير (إعادة بناء المرشحين من المصادر المحفوظة فوراً). السيرفر 20 مساراً. البلدان والوجهات كما هي، بلا نقر إعلانات."
+  "latestVersion": 60,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v60.apk",
+  "notes": "v60: إصلاح قاعدة «منذ ضغطت تشغيل» بعد تصفير قاعدة الهاتف، تسميات صادقة (مسارات حاجزة بروكسي، بمحطة الآن، يحمّلون صفحة فعلاً، محاولات محطات)، وحجز مركزي من قاعدة Enzonic قبل أول محطة حتى لا يستعمل الهاتف بروكسي الخادم (رفض/خطأ = لا تنقّل). السيرفر: جاهز = قابل للحجز الآن فعلاً لا حي تاريخي، تسجيل فحص فوري ودفعات أصغر وحد تصيير أعلى لرفع المسارات فوق 2. البلدان والوجهات كما هي، بلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1947,7 +1947,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v59.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v60.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
