@@ -1,5 +1,5 @@
 {
- "configVersion": 87,
+ "configVersion": 88,
  "configPollSec": 60,
  "cooldownHours": 0,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 62,
+ "latestVersion": 63,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -81,9 +81,9 @@
   "laneBirthGate": 2
  },
  "checking": {
-  "fetchFreshSec": 60,
+  "fetchFreshSec": 180,
   "fetchFullSec": 1800,
-  "fetchThreads": 4,
+  "fetchThreads": 2,
   "freshBoostA": 40,
   "freshBoostB": 30,
   "newBoostA": 60,
@@ -1941,9 +1941,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 62,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v62.apk",
-  "notes": "v62: إلغاء كل حواجز البروكسي القبلية. الاختبار الوحيد صفحتنا stack أولاً فوراً؛ إن فشلت ينتهي البروكسي، وإن نجحت يكمل للسمارتين. بلا نقر إعلانات."
+  "latestVersion": 63,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v63.apk",
+  "notes": "v63 إصلاح توقف v62: مجموعة مرشحين أصغر، لا إدخال/قص لكل سطر مصدر، جلب أهدأ ومسح محدود. بلا حواجز بروكسي، صفحتنا stack أولاً، بلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1951,7 +1951,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v62.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v63.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
