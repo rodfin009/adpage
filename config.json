@@ -1,5 +1,5 @@
 {
- "configVersion": 88,
+ "configVersion": 89,
  "configPollSec": 60,
  "cooldownHours": 0,
  "dwellMs": 35000,
@@ -9,7 +9,7 @@
   "https://rodfin009.github.io/adpage/stack.html"
  ],
  "webViews": 50,
- "latestVersion": 63,
+ "latestVersion": 64,
  "allowedCountries": "ALL",
  "preferredCountries": {
   "US": 3.0,
@@ -53,9 +53,9 @@
   "enabled": true,
   "rotate": false,
   "order": [
-   "stack",
    "asiafilm",
-   "araplhn"
+   "araplhn",
+   "stack"
   ],
   "consecNetFailLimit": 2,
   "perStationCooldown": false,
@@ -1941,9 +1941,9 @@
   "experiment": "v46-rules"
  },
  "update": {
-  "latestVersion": 63,
-  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v63.apk",
-  "notes": "v63 إصلاح توقف v62: مجموعة مرشحين أصغر، لا إدخال/قص لكل سطر مصدر، جلب أهدأ ومسح محدود. بلا حواجز بروكسي، صفحتنا stack أولاً، بلا نقر إعلانات."
+  "latestVersion": 64,
+  "apkUrl": "https://rodfin009.github.io/adpage/visitor-v64.apk",
+  "notes": "v64: السمارتان asiafilm وaraplhn أولاً ثم صفحتنا stack، فشل محطة لا يحجب الباقي. إصلاح حاجز المسارات: ولادة مسارين بالثانية بدل مسار كل 4 ثوانٍ، ضغط الذاكرة لا يوقف الولادات، تراجع الخانة أقصاه 5 ثوانٍ بدل 120. بلا حواجز بروكسي وبلا نقر إعلانات."
  },
  "hist": {
   "uploadUrl": "",
@@ -1951,7 +1951,7 @@
   "chunkBytes": 65536,
   "maxBytesPerDay": 33554432
  },
- "apkUrl": "https://rodfin009.github.io/adpage/visitor-v63.apk",
+ "apkUrl": "https://rodfin009.github.io/adpage/visitor-v64.apk",
  "egressProbe": {
   "enabled": false,
   "mode": "off",
